@@ -166,16 +166,13 @@
 	
 	"symbols":
 	{
-		"symbol_color": { "red": 0.0, "green": 0.0, "blue": 0.0, "alpha": 0.0 },
-		"encoded_symbol_color": { "red": 0.31, "green": 0.6, "blue": 0.976, "alpha": 1.0 },
-		"engaged_symbol_color": { "red": 0.31, "green": 0.6, "blue": 0.976, "alpha": 1.0 },
+		"idle_symbols": { "color": { "r": 0, "g": 0, "b": 0 }, "glow": false },
 		
-		"symbols_glow": true,
-		"encoded_symbols_glow": true,
-		"engaged_symbols_glow": true,
+		"unencoded_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 0 } },
+		"unencoded_symbols_incoming": { "color": { "r": 0, "g": 0, "b": 0, "a": 0 } },
 		
-		"engage_encoded_symbols": true,
-		"engage_symbols_on_incoming": true,
+		"engaged_symbols": { "color": { "r": 79, "g": 153, "b": 249 }, "glow": true },
+		"unengaged_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 0 } },
 		
 		"permanent_point_of_origin": "aergates:aer_bronze",
 		"permanent_symbols": "aergates:aer_bronze"
