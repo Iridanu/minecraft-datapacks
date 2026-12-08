@@ -166,13 +166,24 @@
 	
 	"symbols":
 	{
-		"idle_symbols": { "color": { "r": 0, "g": 0, "b": 0 }, "glow": false },
+		"engage_encoded_symbols": true,
+		"engage_symbols_on_incoming": true,
 		
-		"unencoded_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 0 } },
-		"unencoded_symbols_incoming": { "color": { "r": 0, "g": 0, "b": 0, "a": 0 } },
+		"idle_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 75 }, "glow": true },
 		
-		"engaged_symbols": { "color": { "r": 79, "g": 153, "b": 249 }, "glow": true },
-		"unengaged_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 0 } },
+		"encoding_symbol": { "color": { "r": 255, "g": 255, "b": 255, "a": 255 }, "glow": true },
+		
+		"encoded_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 255 }, "glow": true },
+		"encoded_symbols_incoming": { "color": {"r": 200, "g": 100, "b": 255, "a": 255 }, "glow": true },
+		
+		"unencoded_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
+		"unencoded_symbols_incoming": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
+		
+		"engaged_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 255 }, "glow": true },
+		"engaged_symbols_incoming": { "color": {"r": 200, "g": 100, "b": 255, "a": 255}, "glow": true },
+		
+		"unengaged_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
+		"unengaged_symbols_incoming": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
 		
 		"permanent_point_of_origin": "aergates:aer_bronze",
 		"permanent_symbols": "aergates:aer_bronze"
