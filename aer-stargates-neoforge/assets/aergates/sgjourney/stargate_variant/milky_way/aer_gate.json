@@ -166,24 +166,15 @@
 	
 	"symbols":
 	{
-		"engage_encoded_symbols": true,
-		"engage_symbols_on_incoming": true,
 		
-		"idle_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 75 }, "glow": true },
+		"idle_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 100 }, "glow": true },
 		
 		"encoding_symbol": { "color": { "r": 255, "g": 255, "b": 255, "a": 255 }, "glow": true },
-		
-		"encoded_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 255 }, "glow": true },
+		"encoded_symbols": { "color": { "r": 200, "g": 100, "b": 255, "a": 255 }, "glow": true },
 		"encoded_symbols_incoming": { "color": {"r": 200, "g": 100, "b": 255, "a": 255 }, "glow": true },
 		
-		"unencoded_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
-		"unencoded_symbols_incoming": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
-		
 		"engaged_symbols": { "color": { "r": 79, "g": 153, "b": 249, "a": 255 }, "glow": true },
-		"engaged_symbols_incoming": { "color": {"r": 200, "g": 100, "b": 255, "a": 255}, "glow": true },
-		
-		"unengaged_symbols": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
-		"unengaged_symbols_incoming": { "color": { "r": 0, "g": 0, "b": 0, "a": 255 } },
+		"engaged_symbols_incoming": { "color": {"r": 255, "g": 0, "b": 0, "a": 255}, "glow": true },
 		
 		"permanent_point_of_origin": "aergates:aer_bronze",
 		"permanent_symbols": "aergates:aer_bronze"
@@ -192,7 +183,7 @@
 	"stargate_model":
 	{
 		"movie_chevron_locking": false,
-		"movie_primary_chevron": false,
+		"movie_primary_chevron": true,
 		"raise_back_chevrons": false
 	},
 	
