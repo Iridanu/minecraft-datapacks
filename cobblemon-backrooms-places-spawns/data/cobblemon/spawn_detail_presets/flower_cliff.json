@@ -1,0 +1,7 @@
+{
+	"condition": {
+		"structures": [
+			"#places-spawns:is_flower_cliff"
+		]
+	}
+}

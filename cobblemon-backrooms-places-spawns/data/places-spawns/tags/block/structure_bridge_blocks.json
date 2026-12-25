@@ -1,0 +1,15 @@
+{
+	"values": [
+		"places:structure_block_pillar",
+		"places:asphalt_destructable",
+		"places:structure_block_block",
+		"places:structure_block_tiles",
+		"places:structure_block_lamp",
+		"places:structure_block_stairs",
+		"places:structure_block_slab",
+		"minecraft:white_concrete_powder",
+		"minecraft:andesite",
+		"minecraft:polished_andesite",
+		"minecraft:smooth_stone_slab"
+	]
+}

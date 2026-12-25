@@ -1,0 +1,15 @@
+{
+	"values": [
+		"places:moist_carpet",
+		"places:moist_carpet_puddle",
+		"places:moldy_carpet",
+		"places:moist_carpet_slab",
+		"places:moist_carpet_stairs",
+		"places:gray_moist_carpet",
+		"places:gray_moist_carpet_slab",
+		"places:gray_moist_carpet_stairs",
+		"places:pattern_carpet",
+		"places:pattern_carpet_slab",
+		"places:pattern_carpet_stairs"
+	]
+}

@@ -1,0 +1,50 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "obyless-places-alpha",
+            "pokemon": "obyless",
+            "presets": [
+                "structure_bridge"
+            ],
+            "type": "pokemon-herd",
+            "spawnablePositionType": "grounded",
+			"maxHerdSize": 5,
+            "bucket": "boss",
+            "level": "50-100",
+            "weight": 10.0,
+			"weightMultiplier": {
+				"condition": {
+					"canSeeSky": false
+				},
+				"multiplier": 5
+			},
+            "condition": {
+                "biomes": [
+                    "places:structure_bridge"
+                ]
+            },
+			"herdablePokemon": [
+				{
+					"pokemon": "obyless held_item=cobblemon:psychic_gem alpha=true",
+					"weight": 30.0,
+					"levelRange": "1-100",
+					"maxTimes": 1,
+					"isLeader": true,
+					"isFollower": false
+				},
+				{
+					"pokemon": "obyless",
+					"weight": 80.0,
+					"levelRange": "50-100",
+					"levelRangeOffset": "-2-3",
+					"maxTimes": 5,
+					"isLeader": false,
+					"isFollower": true
+				}
+			]
+        }
+    ]
+}

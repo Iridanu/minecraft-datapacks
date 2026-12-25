@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "blissey-places",
+            "pokemon": "blissey",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "40-54",
+            "weight": 2,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
+                ]
+            }
+        }
+    ]
+}

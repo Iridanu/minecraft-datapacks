@@ -12,7 +12,7 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "ultrarare",
-            "level": "27-60",
+            "level": "26-54",
             "weight": 1,
             "condition": {
                 "biomes": [

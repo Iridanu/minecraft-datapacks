@@ -12,7 +12,7 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "rare",
-            "level": "27-60",
+            "level": "40-62",
             "weight": 1,
             "condition": {
                 "biomes": [
@@ -29,11 +29,47 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "rare",
-            "level": "27-60",
+            "level": "40-62",
             "weight": 3,
             "condition": {
                 "biomes": [
                     "#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "raticate-alolan-places",
+            "pokemon": "raticate alolan",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "40-62",
+            "weight": 1,
+            "condition": {
+                "biomes": [
+                    "places:red_road",
+					"places:red_city"
+                ]
+            }
+        },
+		{
+            "id": "raticate-kantonian-places",
+            "pokemon": "raticate kantonian",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "40-62",
+            "weight": 3,
+            "condition": {
+                "biomes": [
+                    "places:red_road",
+					"places:red_city"
                 ]
             }
         }

@@ -11,12 +11,29 @@
             ],
             "type": "pokemon",
             "spawnablePositionType": "grounded",
-            "bucket": "ultarare",
-            "level": "27-60",
+            "bucket": "ultra-rare",
+            "level": "60-70",
             "weight": 1,
             "condition": {
                 "biomes": [
                     "#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "hoopa-places-2",
+            "pokemon": "hoopa",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "ultra-rare",
+            "level": "60-70",
+            "weight": 1,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
                 ]
             }
         }

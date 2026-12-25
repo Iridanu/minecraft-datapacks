@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"maxY": 56,
+		"neededBaseBlocks": [
+			"#places-spawns:rooms_0_blocks"
+		]
+	}
+}

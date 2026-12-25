@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"maxY": 72,
+		"neededBaseBlocks": [
+			"#places-spawns:red_road_blocks"
+		]
+	}
+}

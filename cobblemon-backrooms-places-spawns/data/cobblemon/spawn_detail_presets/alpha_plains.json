@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"minY": 60,
+		"neededBaseBlocks": [
+			"#places-spawns:alpha_plain_blocks"
+		]
+	}
+}

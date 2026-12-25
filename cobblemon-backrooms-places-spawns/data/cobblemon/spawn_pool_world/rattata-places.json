@@ -12,7 +12,7 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "rare",
-            "level": "27-60",
+            "level": "12-44",
             "weight": 3,
             "condition": {
                 "biomes": [
@@ -29,11 +29,47 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "rare",
-            "level": "27-60",
+            "level": "12-44",
             "weight": 9,
             "condition": {
                 "biomes": [
                     "#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "rattata-alolan-places",
+            "pokemon": "rattata alolan",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "12-44",
+            "weight": 3,
+            "condition": {
+                "biomes": [
+                    "places:red_road",
+					"places:red_city"
+                ]
+            }
+        },
+		{
+            "id": "rattata-kantonian-places",
+            "pokemon": "rattata kantonian",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "12-44",
+            "weight": 9,
+            "condition": {
+                "biomes": [
+                    "places:red_road",
+					"places:red_city"
                 ]
             }
         }

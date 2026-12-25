@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "duplicat-places",
+            "pokemon": "duplicat",
+            "presets": [
+                "rooms_0"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "12-45",
+            "weight": 3,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_rooms_0"
+                ]
+            }
+        }
+    ]
+}

@@ -12,11 +12,29 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "rare",
-            "level": "27-60",
+            "level": "24-68",
             "weight": 1,
             "condition": {
                 "biomes": [
                     "#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "shuppet-places",
+            "pokemon": "shuppet",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "12-44",
+            "weight": 1,
+            "condition": {
+                "biomes": [
+                    "places:red_city",
+					"places:red_road"
                 ]
             }
         }

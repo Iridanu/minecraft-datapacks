@@ -1,0 +1,30 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "unown-places",
+            "pokemon": "unown",
+            "presets": [
+                "structure_bridge"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "1-100",
+            "weight": 20,
+			"weightMultiplier": {
+				"condition": {
+					"canSeeSky": false
+				},
+				"multiplier": 90
+			},
+            "condition": {
+                "biomes": [
+                    "places:structure_bridge"
+                ]
+            }
+        }
+    ]
+}

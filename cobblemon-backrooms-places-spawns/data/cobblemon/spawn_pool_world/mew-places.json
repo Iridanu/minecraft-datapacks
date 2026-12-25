@@ -1,0 +1,47 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "mew-places",
+            "pokemon": "mew",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "ultra-rare",
+            "level": "60-90",
+            "weight": 1,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
+                ]
+            },
+			"anticondition": {
+				"structures": [
+					"places:flower_cliff"
+				]
+			}
+        },
+		{
+            "id": "mew-places-2",
+            "pokemon": "mew",
+            "presets": [
+                "flower_cliff"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "ultra-rare",
+            "level": "60-90",
+            "weight": 7,
+			"condition": {
+				"neededNearbyBlocks": [
+					"minecraft:cherry_log",
+					"minecraft:cherry_leaves"
+				]
+			}
+        }
+    ]
+}

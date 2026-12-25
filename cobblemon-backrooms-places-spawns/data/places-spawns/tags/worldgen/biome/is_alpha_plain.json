@@ -1,0 +1,11 @@
+{
+	"replace": false,
+	"values":
+	[
+		"places:alpha_beach",
+		"places:alpha_ocean",
+		"places:alpha_plains",
+		"places:alpha_river",
+		"places:alpha_stone_ocean"
+	]
+}

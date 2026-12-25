@@ -1,0 +1,42 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "malarach-places",
+            "pokemon": "malarach",
+            "presets": [
+                "structure_bridge"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommmon",
+            "level": "30-54",
+            "weight": 4,
+            "condition": {
+                "biomes": [
+                    "places:structure_bridge"
+                ]
+            }
+        },
+		{
+            "id": "malarach-places",
+            "pokemon": "malarach",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "35-65",
+            "weight": 2,
+            "condition": {
+                "biomes": [
+                    "places:red_city",
+					"places:red_road"
+                ]
+            }
+        }
+    ]
+}

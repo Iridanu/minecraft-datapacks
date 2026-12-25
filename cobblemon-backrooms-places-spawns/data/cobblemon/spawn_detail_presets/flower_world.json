@@ -1,0 +1,7 @@
+{
+	"condition": {
+		"neededBaseBlocks": [
+			"#places-spawns:flower_world_blocks"
+		]
+	}
+}

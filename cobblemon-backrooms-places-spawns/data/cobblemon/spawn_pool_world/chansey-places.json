@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "chansey-places",
+            "pokemon": "chansey",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "17-45",
+            "weight": 60,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
+                ]
+            }
+        }
+    ]
+}

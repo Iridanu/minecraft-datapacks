@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "sylveon-places",
+            "pokemon": "sylveon",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "28-53",
+            "weight": 5,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "happiny-places",
+            "pokemon": "happiny",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "1-22",
+            "weight": 40,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
+                ]
+            }
+        }
+    ]
+}

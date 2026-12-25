@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "blacephalon-places",
+            "pokemon": "blacephalon",
+            "presets": [
+                "structure_bridge"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "ultra-rare",
+            "level": "60-80",
+            "weight": 2,
+            "condition": {
+                "biomes": [
+                    "places:structure_bridge"
+                ]
+            }
+        }
+    ]
+}

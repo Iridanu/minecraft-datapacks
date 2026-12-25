@@ -12,11 +12,29 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "rare",
-            "level": "27-60",
+            "level": "24-52",
             "weight": 2,
             "condition": {
                 "biomes": [
                     "#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "spinda-places",
+            "pokemon": "spinda",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "24-52",
+            "weight": 2,
+            "condition": {
+                "biomes": [
+                    "places:red_road",
+					"places:red_city"
                 ]
             }
         }

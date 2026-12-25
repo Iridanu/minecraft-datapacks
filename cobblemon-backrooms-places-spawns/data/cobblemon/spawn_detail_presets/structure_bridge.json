@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"minY": 61,
+		"neededBaseBlocks": [
+			"#places-spawns:structure_bridge_blocks"
+		]
+	}
+}

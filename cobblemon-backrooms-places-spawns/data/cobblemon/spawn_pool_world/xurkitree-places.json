@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "xurkitree-places",
+            "pokemon": "xurkitree",
+            "presets": [
+                "rooms_0"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "ultra-rare",
+            "level": "60-80",
+            "weight": 1,
+            "condition": {
+                "biomes": [
+                    "places:structure_bridge"
+                ]
+            }
+        }
+    ]
+}

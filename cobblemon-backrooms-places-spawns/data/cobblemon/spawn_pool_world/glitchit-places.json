@@ -1,0 +1,76 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "glitchit-places",
+            "pokemon": "glitchit",
+            "presets": [
+                "rooms_0"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "8-33",
+            "weight": 10.0,
+            "condition": {
+                "biomes": [
+					"#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "glitchit-places2",
+            "pokemon": "glitchit",
+            "presets": [
+				"alpha_plains"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "8-33",
+            "weight": 10.0,
+            "condition": {
+                "biomes": [
+					"#places-spawns:is_alpha_plain"
+                ]
+            }
+        },
+		{
+            "id": "glitchit-places3",
+            "pokemon": "glitchit",
+            "presets": [
+				"red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "uncommon",
+            "level": "8-33",
+            "weight": 10.0,
+            "condition": {
+                "biomes": [
+					"places:red_road",
+					"places:red_city"
+                ]
+            }
+        },
+		{
+            "id": "glitchit-places4",
+            "pokemon": "glitchit",
+            "presets": [
+				"structure_bridge"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "common",
+            "level": "8-33",
+            "weight": 40.0,
+            "condition": {
+                "biomes": [
+                    "places:structure_bridge"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+	"values": [
+		"places:polished_cement",
+		"places:asphalt_destructable",
+		"places:asphalt_2_yellow_lines",
+		"places:red_astroturf_grass",
+		"places:reinforced_concrete_destructable",
+		"places:weathered_cement",
+		"places:weathering_cement",
+		"minecraft:white_concrete_powder",
+		"minecraft:andesite",
+		"minecraft:polished_andesite",
+		"minecraft:granite",
+		"minecraft:polished_granite"
+	]
+}

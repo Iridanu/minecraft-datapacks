@@ -11,12 +11,30 @@
             ],
             "type": "pokemon",
             "spawnablePositionType": "grounded",
-            "bucket": "rare",
-            "level": "27-60",
+            "bucket": "uncommon",
+            "level": "8-32",
             "weight": 4,
             "condition": {
                 "biomes": [
                     "#places-spawns:is_rooms_0"
+                ]
+            }
+        },
+		{
+            "id": "munna-places",
+            "pokemon": "munna",
+            "presets": [
+                "red_road"
+            ],
+            "type": "pokemon",
+            "spawnablePositionType": "grounded",
+            "bucket": "rare",
+            "level": "12-40",
+            "weight": 2,
+            "condition": {
+                "biomes": [
+                    "places:red_city",
+					"places:red_road"
                 ]
             }
         }

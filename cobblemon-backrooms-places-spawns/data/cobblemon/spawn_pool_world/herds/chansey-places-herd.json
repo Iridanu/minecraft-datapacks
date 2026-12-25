@@ -1,0 +1,43 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "chansey-places-herd",
+            "pokemon": "chansey",
+            "presets": [
+                "flower_world"
+            ],
+            "type": "pokemon-herd",
+            "spawnablePositionType": "grounded",
+			"maxHerdSize": 8,
+            "bucket": "uncommon",
+            "level": "17-45",
+            "weight": 20,
+            "condition": {
+                "biomes": [
+                    "#places-spawns:is_flower_world"
+                ]
+            },
+			"herdablePokemon": [
+				{
+					"pokemon": "chansey",
+					"weight": 120,
+					"levelRange": "17-45",
+					"maxTimes": 4,
+					"isLeader": false,
+					"isFollower": true
+				},
+				{
+					"pokemon": "happiny",
+					"weight": 80,
+					"levelRange": "1-22",
+					"maxTimes": 2,
+					"isLeader": false,
+					"isFollower": true
+				}
+			]
+        }
+    ]
+}

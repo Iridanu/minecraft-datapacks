@@ -12,11 +12,12 @@
             "type": "pokemon",
             "spawnablePositionType": "grounded",
             "bucket": "ultrarare",
-            "level": "27-60",
+            "level": "52-78",
             "weight": 1,
             "condition": {
                 "biomes": [
-                    "#places-spawns:is_rooms_0"
+                    "#places-spawns:is_rooms_0",
+					"#places-spawns:is_alpha_plain"
                 ]
             }
         }
